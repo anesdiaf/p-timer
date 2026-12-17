@@ -1,0 +1,19 @@
+# Build output
+/build/
+/build-*/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.lib
+
+# Saved by the app beside the executable
+settings.txt
+tasks-history.json
+
+# Editors and OS files
+.vs/
+*.user
+*.suo
+.DS_Store
+Thumbs.db

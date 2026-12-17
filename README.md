@@ -1,5 +1,7 @@
 # p-timer
 
+![p-timer app screenshot](images/screenshot.png)
+
 p-timer is a small desktop timer app written in C with the [CUI](https://github.com/yappologistic/CUI) library.
 It has a Pomodoro timer, a stopwatch, a countdown timer, a task list, posture checks, and water reminders.
 
